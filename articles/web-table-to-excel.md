@@ -27,7 +27,7 @@
 
 ![전체 거래 3건을 조회한 웹 정산표. 결제액 50,000원에서 환불액 5,000원을 빼면 순액은 45,000원이다.](https://raw.githubusercontent.com/naya-an-tech/web-table-to-excel/fbafa9090aae183baa9f0ed9973db192b6fb260f/articles/images/settlement-all.png)
 
-[11월 정산표 데모 열기](https://naya-excel-report-demo.vercel.app/)
+[참고 사이트 · 11월 정산표 데모](https://ian-agent-excel.vercel.app/)
 
 화면에서 합의한 뒤 버튼 이름을 **‘현재 조회 결과를 엑셀로 저장’**으로 정합니다. 환불만 보고 눌렀다면 파일에도 T03 한 줄과 −5,000원이 들어갑니다. 페이지를 나눈 화면에서는 현재 필터를 통과한 전체 행을 내보낸다고 정할 수 있습니다. 화면과 파일이 같은 행 목록과 계산 규칙을 사용하면, 열을 하나 바꿔 달라는 요청도 한 곳에서 반영할 수 있습니다.
 
