@@ -1,0 +1,16 @@
+<!doctype html>
+<html lang="ko">
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>11월 정산표 · NAYA-AN TECH</title>
+<link rel="stylesheet" href="./style.css">
+<header><div class="wrap top"><strong><i aria-hidden="true">▦</i> NAYA-AN TECH</strong><span>REPORT LAB</span></div></header>
+<main class="wrap">
+<p class="eyebrow">MONTHLY SETTLEMENT</p><h1>11월 정산표</h1>
+<p class="intro">가상 거래 세 건으로 정산 기준을 확인하고, 조회한 내역을 엑셀로 저장해 보세요.</p>
+<section class="summary" aria-label="조회 결과 요약"><div><span>결제액</span><strong id="paid"></strong></div><div><span>환불액</span><strong id="refunded"></strong></div><div><span>순액</span><strong id="net"></strong></div></section>
+<section class="ledger"><div class="head"><div><p class="eyebrow">TRANSACTIONS</p><h2>거래 내역</h2></div><button id="download" class="download">↓ &nbsp; 현재 조회 결과를 엑셀로 저장</button></div>
+<div class="controls"><div role="group" aria-label="거래 유형"><button data-filter="all" aria-pressed="true">전체</button><button data-filter="refund" aria-pressed="false">환불만</button></div><span id="count" role="status"></span></div>
+<div class="scroll"><table><thead><tr><th>거래 ID</th><th>발생일</th><th>주문 번호</th><th>결제액</th><th>환불액</th><th>순액</th></tr></thead><tbody></tbody><tfoot></tfoot></table></div></section>
+<p class="note" id="notice" role="status">금액 단위는 원이며, 환불은 발생한 달에 반영합니다.</p>
+</main><footer class="wrap"><a href="https://naya-an-tech.github.io/web-table-to-excel">정산 자동화 글 읽기</a><a href="https://iaaan.work/">iaaan.work</a></footer>
+<script type="module" src="./main.js"></script></html>

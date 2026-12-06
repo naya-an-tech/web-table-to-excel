@@ -4,6 +4,10 @@
 
 **[글 읽기 · 매달 만드는 엑셀, 어디부터 자동화할까요?](articles/web-table-to-excel.md)**
 
+[11월 정산표 데모 열기](https://naya-excel-report-demo.vercel.app/) · [ExcelJS 구현](demo/report.js)
+
+데모를 로컬에서 실행하려면 `demo/`에서 `npm ci`, `npm run dev`를 실행하세요. `npm test`는 전체·환불 조회 결과를 XLSX로 저장한 뒤 다시 읽어 검증합니다.
+
 ## 프로젝트에서 사용하기
 
 이 저장소를 열면 Codex와 Antigravity(agy)는 `.agents/skills/web-table-to-excel/`에서 스킬을 찾습니다. Claude Code용 `.claude/skills/web-table-to-excel`은 같은 폴더를 가리키는 상대 심볼릭 링크입니다. 링크를 지원하지 않는 체크아웃이나 다른 프로젝트에서는 아래 표의 위치에 스킬 원본 폴더를 복사하세요. [스킬 원본](.agents/skills/web-table-to-excel/SKILL.md)
